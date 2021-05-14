@@ -13,3 +13,4 @@
 # Configurations
 * [Main](https://github.com/eliteSchwein/mooncord/wiki/Main-Configuration)
 * [Permissions](https://github.com/eliteSchwein/mooncord/wiki/Permission-Configuration)
+* [Status](https://github.com/eliteSchwein/mooncord/wiki/Status-Configuration)
