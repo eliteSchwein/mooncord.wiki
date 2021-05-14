@@ -10,9 +10,3 @@ Important Note, you need to configure both Moonraker URL's
 - bottoken: Enter your Bot Token here [Preparations](https://github.com/eliteSchwein/mooncord/wiki/Preparations)
 - botapplicationkey: Enter your Application Public Key here [Preparations](https://github.com/eliteSchwein/mooncord/wiki/Preparations)
 - botapplicationid: Enter your Application Public ID here [Preparations](https://github.com/eliteSchwein/mooncord/wiki/Preparations)
-- masterid: Enter your Client ID here [Tutorial](https://techswift.org/2020/04/22/how-to-find-your-user-id-on-discord)
-
-Important Note, you need to configure bottoken for the bot to work, and masterid to access all commands!
-
-- statusupdateinterval: Auto Status Update per Seconds or Percent (default: 10)
-- statusupdatepercent: Use Percent for Auto Status instead of Seconds (default: false)
