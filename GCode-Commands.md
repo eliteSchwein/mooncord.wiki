@@ -1,3 +1,4 @@
 - RESPOND PREFIX=timelapse MSG=photo: Take a Snapshot
 - RESPOND PREFIX=mooncord.invite MSG=get: get the Bot Invite Link
-- RESPOND PREFIX=mooncord.broadcast MSG=photo
+- RESPOND PREFIX=mooncord.broadcast MSG=&#60;input&#62;: Broadcast a Message via GCode
+
