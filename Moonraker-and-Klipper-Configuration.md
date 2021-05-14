@@ -9,7 +9,7 @@ put this into your moonraker.conf
     install_script: scripts/install.sh
     enable_node_updates: True
 
-#### Configure Klipper Response Feature (needed for Broadcast and Timelapse Feature, should be auto installed via installer script)
+#### Configure Klipper Response Feature (needed for Broadcast and Timelapse Feature)
 
     [respond]
     default_type: command
