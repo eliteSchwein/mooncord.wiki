@@ -5,3 +5,7 @@
 * [Main Configuration](https://github.com/eliteSchwein/mooncord/wiki/Main-Configuration)
 * [Invite](https://github.com/eliteSchwein/mooncord/wiki/Invite)
 * [Application Control](https://github.com/eliteSchwein/mooncord/wiki/Application-Control)
+
+# Usage
+* [Commands](https://github.com/eliteSchwein/mooncord/wiki/Commands)
+* [Permissions](https://github.com/eliteSchwein/mooncord/wiki/Permissions)
