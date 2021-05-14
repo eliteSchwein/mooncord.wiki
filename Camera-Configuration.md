@@ -1,3 +1,4 @@
+- url: URL for the Cam Snapshot (dont use the Stream URL!)
 - rotation &#60;0/90/180/270&#62;: Rotate the Cam  _default: 0_
 - vertical_mirror: Vertical Mirror the Cam _default: false_
 - horizontal_mirror: Horizontal Mirror the Cam _default: false_
