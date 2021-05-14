@@ -1,4 +1,3 @@
-- rotation: Rotate the Cam  _default: 0_
-- use_percent: Use Percent for Auto Status instead of Seconds _default: true_
-- min_interval: Minimum Interval between Status Messages in Seconds, <br>
-     when the last Status Message is not the newest Message in the channel _default: 60_
+- rotation &#60;0/90/180/270&#62;: Rotate the Cam  _default: 0_
+- vertical_mirror: Vertical Mirror the Cam _default: false_
+- horizontal_mirror: Horizontal Mirror the Cam _default: false_
