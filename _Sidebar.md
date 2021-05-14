@@ -3,3 +3,4 @@
 * [Preparations](https://github.com/eliteSchwein/mooncord/wiki/Preparations)
 * [Installation](https://github.com/eliteSchwein/mooncord/wiki/Installation)
 * [Main Configuration](https://github.com/eliteSchwein/mooncord/wiki/Main-Configuration)
+* [Invite](https://github.com/eliteSchwein/mooncord/wiki/Invite)
