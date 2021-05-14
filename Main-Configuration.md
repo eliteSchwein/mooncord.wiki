@@ -10,4 +10,4 @@ Important Note, you need to configure both Moonraker URL's
 - bottoken: Enter your Bot Token here [Preparations](https://github.com/eliteSchwein/mooncord/wiki/Preparations)
 - botapplicationkey: Enter your Application Public Key here [Preparations](https://github.com/eliteSchwein/mooncord/wiki/Preparations)
 - botapplicationid: Enter your Application Public ID here [Preparations](https://github.com/eliteSchwein/mooncord/wiki/Preparations)
-- language &#60;locale&#62;: Select the Language of the Bot, you can see the locales here: _default: en_
+- language &#60;locale&#62;: Select the Language of the Bot, you can see the locales [here](https://github.com/eliteSchwein/mooncord/locales) _default: en_
