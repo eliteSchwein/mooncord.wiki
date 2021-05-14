@@ -8,4 +8,4 @@ Alternative you can use this GCode Command:
 
     RESPOND PREFIX=mooncord.invite MSG=get
 
-_Note you need Bot Controller to access all Commands_
+_Note you need Bot Controller to access all Commands see: [here](https://github.com/eliteSchwein/mooncord/wiki/Permissions)_
