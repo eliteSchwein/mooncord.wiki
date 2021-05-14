@@ -15,3 +15,5 @@
 * [Permissions](https://github.com/eliteSchwein/mooncord/wiki/Permission-Configuration)
 * [Status](https://github.com/eliteSchwein/mooncord/wiki/Status-Configuration)
 * [Timelapse](https://github.com/eliteSchwein/mooncord/wiki/Timelapse-Configuration)
+
+# Misc
