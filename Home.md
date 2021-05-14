@@ -1,1 +1,2 @@
-Welcome to the mooncord wiki!
+# Welcome to the mooncord wiki!
+
