@@ -1,6 +1,6 @@
 You need following macros: 
 
-`[gcode_macro PAUSE]
+    [gcode_macro PAUSE]
 rename_existing: BASE_PAUSE
 gcode:
     ##### set defaults #####
