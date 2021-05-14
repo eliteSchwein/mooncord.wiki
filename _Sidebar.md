@@ -10,6 +10,7 @@
 # Usage
 * [Commands](https://github.com/eliteSchwein/mooncord/wiki/Commands)
 * [Permissions](https://github.com/eliteSchwein/mooncord/wiki/Permissions)
+* [GCode Commands](https://github.com/eliteSchwein/mooncord/wiki/GCode-Commands)
 
 # Configurations
 * [Main](https://github.com/eliteSchwein/mooncord/wiki/Main-Configuration)
