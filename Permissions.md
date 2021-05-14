@@ -9,7 +9,7 @@ Roles:
     - Channel Managment Commands
     - Print Pause/Resume/Stop
     - List Print Files
-- Master:
+- Bot Controller:
   - Can access the following Commands:
     - All Commands
   - Can be configured in the permissions.json
