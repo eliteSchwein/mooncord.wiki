@@ -13,3 +13,5 @@ put this into your moonraker.conf
 
     [respond]
     default_type: command
+
+_Restart Klipper and Moonraker after configurate it_
