@@ -1,5 +1,3 @@
-# Preparations
-
 Firstly make sure you've got a Bot Application, you can make it here: [Tutorial](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token).
 
 You need then the Bot Token: [Tutorial](https://github.com/reactiflux/discord-irc/wiki/Creating-a-discord-bot-&-getting-a-token) <br>
