@@ -17,3 +17,4 @@
 * [Timelapse](https://github.com/eliteSchwein/mooncord/wiki/Timelapse-Configuration)
 
 # Misc
+* [Macros](https://github.com/eliteSchwein/mooncord/wiki/Macros)
