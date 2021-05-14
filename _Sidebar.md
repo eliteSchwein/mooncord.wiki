@@ -9,3 +9,6 @@
 # Usage
 * [Commands](https://github.com/eliteSchwein/mooncord/wiki/Commands)
 * [Permissions](https://github.com/eliteSchwein/mooncord/wiki/Permissions)
+
+# Configurations
+* [Main](https://github.com/eliteSchwein/mooncord/wiki/Main-Configuration)
