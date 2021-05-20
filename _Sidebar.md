@@ -21,3 +21,4 @@
 
 # Misc
 * [Macros](https://github.com/eliteSchwein/mooncord/wiki/Macros)
+* [Dev Builds](https://github.com/eliteSchwein/mooncord/wiki/Dev-Mode)
