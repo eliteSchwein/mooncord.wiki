@@ -1,3 +1,4 @@
+#### Filename: config.json
 You need to configure the bot before you start it the first time!
 
 Explanation config.json
