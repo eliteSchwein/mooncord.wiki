@@ -1,3 +1,5 @@
+#### Filename: statusconfig.json
+
 - update_interval: Auto Status Update per Seconds or Percent _default: 10_
 - use_percent: Use Percent for Auto Status instead of Seconds _default: true_
 - min_interval: Minimum Interval between Status Messages in Seconds, <br>
