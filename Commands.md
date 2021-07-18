@@ -11,11 +11,14 @@ _Note: the Bot uses the Slash Command Feature, so every command is explained in 
   - temp: shows current temperatures
   - info &#60;mcu&#62;: shows current informations of a mcu
   - execute &#60;gcode&#62;: execute a Gcode Command
+  - emergencystop: execute a emergency stop
 
 - Basic Commands:
   - info: shows informations about the bot
   - notify: enable Status Updates via DM
-  - hsinfo &#60;component&#62;: shows some Information about the Hardware and Software
+  - loadinfo &#60;component&#62;: shows some Information about the Hardware and Software
+  - timelapse: get the latest Timelapse
+  - getlog &#60;service&#62;: get a Log for a Service
 
 - Permissions:
   _Note: The permissions are explained [here](https://github.com/eliteSchwein/mooncord/wiki/Permissions)_
