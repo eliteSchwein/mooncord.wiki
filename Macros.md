@@ -46,4 +46,5 @@ You need following macros:
         BASE_CANCEL_PRINT
 
 Example for GCode Broadcast Feature:
+
      RESPOND PREFIX=mooncord.broadcast MSG="The Print is awesome"
