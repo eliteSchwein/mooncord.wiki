@@ -1,4 +1,3 @@
-# Connection Configuration
 ![Connection Section](https://img.eliteschw31n.de/PEBE2/QaHUqIMI21.png/raw)
 
 - moonraker_socket_url: websocket url for Moonraker, default: ws://127.0.0.1/websocket
