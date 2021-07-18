@@ -18,6 +18,7 @@
 * [Timelapse](https://github.com/eliteSchwein/mooncord/wiki/Timelapse-Configuration)
 * [Webcam](https://github.com/eliteSchwein/mooncord/wiki/Camera-Configuration)
 * [Language](https://github.com/eliteSchwein/mooncord/wiki/Language-Configuration)
+* [System Notification](https://github.com/eliteSchwein/mooncord/wiki/System-Notifications-Config)
 
 # Misc
 * [Uninstall](https://github.com/eliteSchwein/mooncord/wiki/Uninstall)
