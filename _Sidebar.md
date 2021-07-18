@@ -19,5 +19,6 @@
 * [Camera](https://github.com/eliteSchwein/mooncord/wiki/Camera-Configuration)
 
 # Misc
+* [Uninstall](https://github.com/eliteSchwein/mooncord/wiki/Uninstall)
 * [Macros](https://github.com/eliteSchwein/mooncord/wiki/Macros)
 * [Dev Builds](https://github.com/eliteSchwein/mooncord/wiki/Dev-Mode)
