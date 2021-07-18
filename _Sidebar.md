@@ -12,7 +12,7 @@
 * [GCode Commands](https://github.com/eliteSchwein/mooncord/wiki/GCode-Commands)
 
 # Configurations
-* [Main](https://github.com/eliteSchwein/mooncord/wiki/Main-Configuration)
+* [Connection](https://github.com/eliteSchwein/mooncord/wiki/Connection-Configuration)
 * [Permissions](https://github.com/eliteSchwein/mooncord/wiki/Permission-Configuration)
 * [Status](https://github.com/eliteSchwein/mooncord/wiki/Status-Configuration)
 * [Timelapse](https://github.com/eliteSchwein/mooncord/wiki/Timelapse-Configuration)
