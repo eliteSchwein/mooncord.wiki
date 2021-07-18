@@ -1,5 +1,7 @@
 #### Install Git first
 
+    sudo apt update
+    sudo apt upgrade
     sudo apt install git
 
 #### Install MoonCord and its Dependencies
