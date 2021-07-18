@@ -11,4 +11,4 @@
     cd ~/mooncord
     bash scripts/install.sh
 
-The installer will open the main configuration.
+The installer will ask you for a config directory, the best option is the klipper_config directory, that way you can edit the mooncord config with your prefered webinterface.
