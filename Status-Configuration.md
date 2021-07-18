@@ -7,6 +7,6 @@
      - enable: enable triggers
      - delay: delay between triggers
      - execute: 
-           - `gcode:` trigger a GCode Command
-           - `website_post:` trigger a Website Post
-           - `website:` trigger a Website get
+          - `gcode:` trigger a GCode Command
+          - `website_post:` trigger a Website Post
+          - `website:` trigger a Website get
