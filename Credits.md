@@ -3,6 +3,7 @@
 - HungerLegend: France
 - jonah1024: Romainia
 - appleboblin: Chinese (Mandarin)
+- metz: Dutch
 
 ## Credits, sources and inspiration
 
