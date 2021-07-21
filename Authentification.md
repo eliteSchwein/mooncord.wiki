@@ -6,6 +6,5 @@ is.
 
 Example:
      [authorization]
-
      trusted_clients:
       127.0.0.1
