@@ -3,6 +3,7 @@
 * [Preparations](https://github.com/eliteSchwein/mooncord/wiki/Preparations)
 * [Installation](https://github.com/eliteSchwein/mooncord/wiki/Installation)
 * [Moonraker Config](https://github.com/eliteSchwein/mooncord/wiki/Moonraker-and-Klipper-Configuration)
+* [Authentification](https://github.com/eliteSchwein/mooncord/wiki/Authentification)
 * [Invite](https://github.com/eliteSchwein/mooncord/wiki/Invite)
 * [Application Control](https://github.com/eliteSchwein/mooncord/wiki/Application-Control)
 
