@@ -2,7 +2,7 @@ please add
 
       127.0.0.1
 
-or when you installed MoonCord on a other Host then the Klipper, add the remote Host IP Address into the Moonraker Config where the **trusted_clients** section is.
+or when you installed MoonCord on a other Host then the Klipper, add the remote Host IP Address into the Moonraker Config where the **_trusted_clients_** section is.
 
 Example:
 
