@@ -22,6 +22,7 @@
 * [System Notification](https://github.com/eliteSchwein/mooncord/wiki/System-Notifications-Config)
 
 # Misc
+* [Future Plans](https://github.com/eliteSchwein/mooncord/wiki/Future-Plans)
 * [Remote Update](https://github.com/eliteSchwein/mooncord/wiki/Remote-Installation-Update)
 * [Multi Install](https://github.com/eliteSchwein/mooncord/wiki/Multi-Installations)
 * [Uninstall](https://github.com/eliteSchwein/mooncord/wiki/Uninstall)
