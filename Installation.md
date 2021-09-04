@@ -11,4 +11,17 @@
     cd ~/mooncord
     bash scripts/install.sh
 
-The installer will ask you for a config directory, the best option is the klipper_config directory, that way you can edit the mooncord config with your prefered webinterface.
+The installer will use /home/pi/klipper_config as default config path.
+
+You can add a Suffix to the Service Name with:
+
+    bash scripts/install.sh --service_suffix=SUFFIX
+
+And you can change the Config Path, please use a absolute Path:
+
+   bash scripts/install.sh --config_path=/THIS/IS/A/EXAMPLE/PATH
+
+You can also use both arguments on the same time:
+
+    bash scripts/install.sh --service_suffix=SUFFIX --config_path=/THIS/IS/A/EXAMPLE/PATH
+    
