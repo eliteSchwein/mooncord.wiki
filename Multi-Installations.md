@@ -13,6 +13,8 @@ To control the Service use:
 
     sudo systemctl <start/stop/restart/status> MoonCord_SUFFIX
 
+## Example
+
 Here is an Example for a second MoonCord installation:
 
 #### Install MoonCord and its Dependencies
@@ -22,6 +24,6 @@ Here is an Example for a second MoonCord installation:
     cd ~/mooncord
     bash scripts/install.sh --service_suffix=2 --config_path=/home/pi/klipper_config2
 
-## Usage
+#### Usage
 
     sudo systemctl <start/stop/restart/status> MoonCord_2
