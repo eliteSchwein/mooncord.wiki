@@ -6,7 +6,7 @@
 - use_at_print_end: Use Timelapse Gif instead Snapshot at Print end, default: false
 - ffmpeg_codec: Define the Encode for FFMPEG, default: libx264
 - ffmpeg_arguments: Define FFMPEG Arguments, default: <br>
-`[ <br>
+`[ \n
             "-pix_fmt yuv420p",
             "-preset slower",
             "-crf 30"
