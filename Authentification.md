@@ -16,4 +16,4 @@ if you use **force_logins: True** please generate a token:
 
 And place the Token in your MoonCord Config:
 
-![MoonCord Moonraker Token](https://img.eliteschw31n.de/PEBE2/fUgAfopA84.png)
+![MoonCord Moonraker Token](https://img.eliteschw31n.de/PEBE2/fUgAfopA84.png/raw)
