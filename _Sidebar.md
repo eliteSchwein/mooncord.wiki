@@ -12,6 +12,9 @@
 * [Permissions](https://github.com/eliteSchwein/mooncord/wiki/Permissions)
 * [GCode Commands](https://github.com/eliteSchwein/mooncord/wiki/GCode-Commands)
 
+# Interaction
+* [Files List](https://github.com/eliteSchwein/mooncord/wiki/Files-List-Interaction)
+
 # Configurations
 * [Connection](https://github.com/eliteSchwein/mooncord/wiki/Connection-Configuration)
 * [Permissions](https://github.com/eliteSchwein/mooncord/wiki/Permission-Configuration)
