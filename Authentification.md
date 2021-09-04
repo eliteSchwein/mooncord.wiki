@@ -9,3 +9,11 @@ Example:
      [authorization]
      trusted_clients:
       127.0.0.1
+
+if you use **force_logins: True** please generate a token:
+
+![Generate Token](https://img.eliteschw31n.de/PEBE2/MoxIdIrU53.gif/raw)
+
+And place the Token in your MoonCord Config:
+
+![MoonCord Moonraker Token](https://img.eliteschw31n.de/PEBE2/fUgAfopA84.png)
