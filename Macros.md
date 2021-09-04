@@ -44,7 +44,3 @@ You need following macros:
         CLEAR_PAUSE
         SDCARD_RESET_FILE
         BASE_CANCEL_PRINT
-
-Example for GCode Broadcast Feature:
-
-     RESPOND PREFIX=mooncord.broadcast MSG="The Print is awesome"
