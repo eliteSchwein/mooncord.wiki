@@ -19,7 +19,7 @@ You can add a Suffix to the Service Name with:
 
 And you can change the Config Path, please use a absolute Path:
 
-   bash scripts/install.sh --config_path=/THIS/IS/A/EXAMPLE/PATH
+    bash scripts/install.sh --config_path=/THIS/IS/A/EXAMPLE/PATH
 
 You can also use both arguments on the same time:
 
