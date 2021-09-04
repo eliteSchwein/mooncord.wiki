@@ -14,6 +14,7 @@
 
 # Interaction
 * [Files List](https://github.com/eliteSchwein/mooncord/wiki/Files-List-Interaction)
+* [File Details](https://github.com/eliteSchwein/mooncord/wiki/File-Details)
 
 # Configurations
 * [Connection](https://github.com/eliteSchwein/mooncord/wiki/Connection-Configuration)
