@@ -1,4 +1,4 @@
-![Timelapse Section](https://img.eliteschw31n.de/PEBE2/GOYavItA67.png/raw)
+![Timelapse Section](https://img.eliteschw31n.de/PEBE2/kUSIsUnE78.png/raw)
 - enable: Enable Timelapse Feature, default: false
 - framerate: Define Timelapse Framerate, default: 10
 - frame_every_layer: take Timelapse Frame every Layer, default: false
