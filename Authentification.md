@@ -10,7 +10,7 @@ Example:
      trusted_clients:
       127.0.0.1
 
-if you use **force_logins: True** please generate a token:
+if you use **force_logins: True** please generate a moonraker token:
 
 ![Generate Token](https://img.eliteschw31n.de/PEBE2/MoxIdIrU53.gif/raw)
 
