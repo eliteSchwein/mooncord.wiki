@@ -1,2 +1,2 @@
     rm -rf ~/mooncord
-    sudo systemctl disabled MoonCord
+    sudo systemctl disable MoonCord
