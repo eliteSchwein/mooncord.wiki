@@ -31,6 +31,7 @@
 * [Misc](https://github.com/eliteSchwein/mooncord/wiki/Misc-Configuration)
 
 # Misc
+* [Q&A](https://github.com/eliteSchwein/mooncord/wiki/Q&A)
 * [Remote Update](https://github.com/eliteSchwein/mooncord/wiki/Remote-Installation-Update)
 * [Multi Install](https://github.com/eliteSchwein/mooncord/wiki/Multi-Installations)
 * [Uninstall](https://github.com/eliteSchwein/mooncord/wiki/Uninstall)
