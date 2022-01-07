@@ -27,6 +27,7 @@
 * [Language](https://github.com/eliteSchwein/mooncord/wiki/Language-Configuration)
 * [Notification](https://github.com/eliteSchwein/mooncord/wiki/Notifications-Config)
 * [Discord](https://github.com/eliteSchwein/mooncord/wiki/Discord--Configuration)
+* [Development](https://github.com/eliteSchwein/mooncord/wiki/Development-Config)
 * [Misc](https://github.com/eliteSchwein/mooncord/wiki/Misc-Configuration)
 
 # Misc
