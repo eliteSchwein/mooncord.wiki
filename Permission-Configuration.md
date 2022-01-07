@@ -12,8 +12,8 @@ Hint: use the /getid command to get the ID from a User.
 - roles: add roles as controller
 - users: add users as controller
 
-### You can use a String (as example "283708074408017920") for a single user/role, or a Number (as example 283708074408017920).
-### For multiple user/roles please use an array (as example [ "283708074408017920", 283708074408017920 ])
+##### You can use a String (as example "283708074408017920") for a single user/role, or a Number (as example 283708074408017920).
+##### For multiple user/roles please use an array (as example [ "283708074408017920", 283708074408017920 ])
 
 ![Botadmins Permission Section](https://img.eliteschw31n.de/PEBE2/suHINuhI20.png/raw)
 
