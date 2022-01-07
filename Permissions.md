@@ -1,14 +1,17 @@
 Roles:
 
+- Everyone:
+  - /info
+  - /status
+  - /getuserid
+  - 
 - Admin:
-  - Discord Guild Admins are also Bot Admins, can be configured in the Settings!
-  - Can access the following Commands:
-    - All Basic Commands
-    - Channel Managment Commands
-    - Print Pause/Resume/Stop
-    - List Print Files
-
+  - Everything what Everyone can access
+  - 
+- Server Admin:
+  - 
 - Bot Controller:
   - Can access the following Commands:
     - All Commands
-  - Can be configured in the permissions.json
+
+[Config Reference](https://github.com/eliteSchwein/mooncord/blob/master/scripts/mooncord_full.json#L41)
