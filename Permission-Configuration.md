@@ -1,4 +1,4 @@
-Hint: use the /getid command to get the ID from a User.
+_Hint: use the /getid command to get the ID from a User._
 
 ![Permission Section](https://img.eliteschw31n.de/PEBE2/goHUROVi46.png/raw)
 - controller: Configure Bot Controllers, this will enable nearly all Commands and Upload via DM.
@@ -12,8 +12,8 @@ Hint: use the /getid command to get the ID from a User.
 - roles: add roles as controller
 - users: add users as controller
 
-##### You can use a String (as example "283708074408017920") for a single user/role, or a Number (as example 283708074408017920).
-##### For multiple user/roles please use an array (as example [ "283708074408017920", 283708074408017920 ])
+_You can use a String (as example "283708074408017920") for a single user/role, or a Number (as example 283708074408017920)._
+_For multiple user/roles please use an array (as example [ "283708074408017920", 283708074408017920 ])_
 
 ![Botadmins Permission Section](https://img.eliteschw31n.de/PEBE2/suHINuhI20.png/raw)
 
@@ -21,8 +21,8 @@ Hint: use the /getid command to get the ID from a User.
 - users: add users as botadmins
 - roles: add roles as botadmins
 
-### Please use the /admin command for this, but if you want to enter the user manuelly, please put the user/role id in a array and only as number
-### as example [ 283708074408017920, 283708074408017920 ]
+_Please use the /admin command for this, but if you want to enter the user manuelly, please put the user/role id in a array and only as number_
+_as example [ 283708074408017920, 283708074408017920 ]_
 
 This is for
 - selections
@@ -38,8 +38,8 @@ defaults [here](https://github.com/eliteSchwein/mooncord/blob/master/scripts/moo
 - users: allow specific users for the interaction, note if its set to "*" it will allow everyone
 - roles: allow specific roles for the interaction
 
-### Please put the user/role id in a array and only as number
-### as example [ 283708074408017920, 283708074408017920 ]
+_Please put the user/role id in a array and only as number_
+_as example [ 283708074408017920, 283708074408017920 ]_
 
 This is for
 - commands
@@ -51,5 +51,5 @@ This is for
 - users: allow specific users for the interaction, note if its set to "*" it will allow everyone
 - roles: allow specific roles for the interaction
 
-### Please put the user/role id in a array and only as number
-### as example [ 283708074408017920, 283708074408017920 ]
+_Please put the user/role id in a array and only as number_
+_as example [ 283708074408017920, 283708074408017920 ]_
