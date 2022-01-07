@@ -25,7 +25,7 @@
 * [Status](https://github.com/eliteSchwein/mooncord/wiki/Status-Configuration)
 * [Webcam](https://github.com/eliteSchwein/mooncord/wiki/Camera-Configuration)
 * [Language](https://github.com/eliteSchwein/mooncord/wiki/Language-Configuration)
-* [System Notification](https://github.com/eliteSchwein/mooncord/wiki/System-Notifications-Config)
+* [Notification](https://github.com/eliteSchwein/mooncord/wiki/Notifications-Config)
 * [Misc](https://github.com/eliteSchwein/mooncord/wiki/Misc-Configuration)
 
 # Misc
