@@ -23,7 +23,6 @@
 * [Message](https://github.com/eliteSchwein/mooncord/wiki/Messages-Configuration)
 * [Permissions](https://github.com/eliteSchwein/mooncord/wiki/Permission-Configuration)
 * [Status](https://github.com/eliteSchwein/mooncord/wiki/Status-Configuration)
-* [Timelapse](https://github.com/eliteSchwein/mooncord/wiki/Timelapse-Configuration)
 * [Webcam](https://github.com/eliteSchwein/mooncord/wiki/Camera-Configuration)
 * [Language](https://github.com/eliteSchwein/mooncord/wiki/Language-Configuration)
 * [System Notification](https://github.com/eliteSchwein/mooncord/wiki/System-Notifications-Config)
