@@ -1,4 +1,4 @@
-_Hint: use the /getid command to get the ID from a User._
+_Hint: use the /getuserid command to get the ID from a User._
 
 ![Permission Section](https://img.eliteschw31n.de/PEBE2/goHUROVi46.png/raw)
 - controller: Configure Bot Controllers, this will enable nearly all Commands and Upload via DM.
