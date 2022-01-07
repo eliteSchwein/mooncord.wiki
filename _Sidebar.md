@@ -19,6 +19,7 @@
 
 # Configurations
 * [Connection](https://github.com/eliteSchwein/mooncord/wiki/Connection-Configuration)
+* [Logger](https://github.com/eliteSchwein/mooncord/wiki/Logger-Configuration)
 * [Permissions](https://github.com/eliteSchwein/mooncord/wiki/Permission-Configuration)
 * [Status](https://github.com/eliteSchwein/mooncord/wiki/Status-Configuration)
 * [Timelapse](https://github.com/eliteSchwein/mooncord/wiki/Timelapse-Configuration)
