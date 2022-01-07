@@ -1,11 +1,11 @@
-**Why is the index.js not minified?**
+**_Why is the index.js not minified?_**
 Its easier to find a issue  when its not minified
 
-**Why not Python**
+**_Why not Python_**
 Because i dont like Python
 
-**The Full Config is way too long**
+**_The Full Config is way too long_**
 The Config is modular, you dont need the full config, only the sections that you want to modify
 
-**Why are there no Docs for Embed Customizing**
+**_Why are there no Docs for Embed Customizing_**
 This Feature is experimentell and not finished, i will provide a doc how you can add a macro button for now.
