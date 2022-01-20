@@ -1,5 +1,5 @@
 ![Status Section](https://img.eliteschw31n.de/PEBE2/vUbiVaxa23.png/raw)
-- update_interval: Auto Status Update per Seconds or Percent, default: 10
+- update_interval: Auto Status Update per Minutes or Percent, default: 10
 - use_percent: Use Percent for Auto Status instead of Seconds, default: true
 - min_interval: Minimum Interval between Status Messages in Seconds, <br>
      when the last Status Message is not the newest Message in the channel, default: 15
