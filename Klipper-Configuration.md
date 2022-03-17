@@ -3,4 +3,4 @@
     [respond]
     default_type: command
 
-_Restart Klipper and Moonraker after configurate it_
+_Restart Klipper after configurate it_
