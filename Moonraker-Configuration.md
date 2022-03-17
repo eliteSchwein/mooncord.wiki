@@ -8,3 +8,5 @@ put this into your moonraker.conf
     origin: https://github.com/eliteschwein/mooncord.git
     install_script: scripts/install.sh
     enable_node_updates: True
+
+_Restart Moonraker after configurate it_
