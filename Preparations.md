@@ -6,4 +6,4 @@ You can create a Discord Application here: https://discord.com/developers/applic
 
 3. Step: generate a Token for the Bot: ![Reset Bot Token](https://img.eliteschw31n.de/PEBE2/HicAgUsE82.png/raw)
 
-4. Step (optional): make your Applcation Secure ![Application Secure](https://img.eliteschw31n.de/PEBE2/SOnUVoto38.png/raw)
+4. Step (optional): make your Application Secure ![Application Secure](https://img.eliteschw31n.de/PEBE2/SOnUVoto38.png/raw)
