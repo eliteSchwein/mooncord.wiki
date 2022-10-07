@@ -67,7 +67,7 @@ if mooncord is not on the same host/computer as the camera stream (example crows
 
 `Please enter your Discord Tag`
 
-please type your full discord tag (example#0001) and hit `enter`, this is required to set yourself as bot controller
+please type your full discord tag (example#0001) and hit **enter**, this is required to set yourself as bot controller
 
 `NodeJS found, do you want to update it`
 
