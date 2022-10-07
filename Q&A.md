@@ -1,8 +1,5 @@
-**_Why is the index.js not minified?_** <br>
-Its easier to find a issue  when its not minified
-
 **_Why not Python_** <br>
-Because i dont like Python
+Because i dont like Python, but there will be soon a MoonCord PY Version
 
 **_The Full Config is way too long_** <br>
 The Config is modular, you dont need the full config, only the sections that you want to modify
