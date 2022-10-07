@@ -75,6 +75,7 @@ a node js installation was found, if you arent on debian/ubuntu/raspbian and/or 
 if you are on debian/ubuntu/raspbian please hit **y** then hit **enter**
 
 `Install Dependencies, this will take some time please wait.....`
+
 drink some coffee, eat something, this step will take some time (on a rpi4 around 7 minutes)...
 
 after that mooncord will temporary start to set the controller and verify that the config is valid, you will see this in the console:
