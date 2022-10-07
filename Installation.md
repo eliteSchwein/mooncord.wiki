@@ -40,7 +40,8 @@
     cd ~/mooncord
     bash scripts/install.sh
 
-
+`Welcome to the MoonCord Installer, as soon as you finished the answers the Installation will start.
+Please enter your Klipper Config Path`
 
 ## This is optional and not required!
 
