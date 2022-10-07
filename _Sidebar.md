@@ -1,6 +1,5 @@
 # Basics
 * [Home](https://github.com/eliteSchwein/mooncord/wiki)
-* [Preparations](https://github.com/eliteSchwein/mooncord/wiki/Preparations)
 * [Installation](https://github.com/eliteSchwein/mooncord/wiki/Installation)
 * [Moonraker Config](https://github.com/eliteSchwein/mooncord/wiki/Moonraker-Configuration)
 * [Klipper Config](https://github.com/eliteSchwein/mooncord/wiki/Klipper-Configuration)
