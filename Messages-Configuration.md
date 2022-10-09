@@ -1,4 +1,10 @@
-![Message Section](https://img.eliteschw31n.de/PEBE2/KASEweKi71.png/raw)
+```json
+"messages": {
+        "show_no_permission_private": true,
+        "icon_set": "acryl",
+        "entries_per_page": 8
+},
+```
 
 - show_no_permission_private: set no Permission Message to private, default: true
 - icon_set: configure icon set for embeds, default: acryl
