@@ -1,4 +1,12 @@
-![Connection Section](https://img.eliteschw31n.de/PEBE2/siDUwOje29.png/raw)
+```json
+"connection": {
+        "moonraker_socket_url": "",
+        "moonraker_url": "http://127.0.0.1",
+        "moonraker_token": "",
+        "moonraker_retry_interval": 2,
+        "bot_token": ""
+},
+```
 
 - moonraker_socket_url: websocket url for Moonraker, default: ws://127.0.0.1/websocket
 - moonraker_url: website url for Moonraker, default: http://127.0.0.1
