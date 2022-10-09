@@ -1,4 +1,21 @@
-![Status Section](https://img.eliteschw31n.de/PEBE2/vUbiVaxa23.png/raw)
+```json
+"status": {
+      "update_interval": 10,
+      "use_percent": true,
+      "min_interval": 15,
+      "gcode_timeout": 600,
+      "before": {
+          "enable": false,
+          "delay": 0,
+          "execute": []
+      },
+      "after": {
+          "enable": false,
+          "delay": 0,
+          "execute": []
+      }
+},
+```
 - update_interval: Auto Status Update per Minutes or Percent, default: 10
 - use_percent: Use Percent for Auto Status instead of Seconds, default: true
 - min_interval: Minimum Interval between Status Messages in Seconds, <br>
