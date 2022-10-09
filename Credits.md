@@ -4,6 +4,7 @@
 - jonah1024: Romainia
 - appleboblin: Chinese (Mandarin)
 - metz: Dutch
+- BlackShade: polish
 
 ## Credits, sources and inspiration
 
