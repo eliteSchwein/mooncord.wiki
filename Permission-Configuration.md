@@ -45,7 +45,7 @@ _For multiple user/roles please use an array (as example [ "283708074408017920",
 _Please use the /admin command for this, but if you want to enter the user manuelly, please put the user/role id in a array and only as number_
 _as example [ 283708074408017920, 283708074408017920 ]_
 
-### Button, Selection & Modals
+### Button, Selection, Reaction & Modals
 This is for
 - selections
 - buttons
